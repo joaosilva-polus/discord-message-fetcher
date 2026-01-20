@@ -1,0 +1,4 @@
+info.txt
+config*.json
+venv/
+messages_archive/
